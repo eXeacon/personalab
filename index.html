@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PersonaLab | VoC Analytics Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout">
+    <aside class="sidebar">
+        <div class="sidebar__header">
+            <div class="sidebar__logo">PersonaLab</div>
+            <div class="project-select">
+                <span class="project-select__label">CURRENT PROJECT</span>
+                <div class="project-select__box">
+                    <select class="project-select__input">
+                        <option>Market Analysis 2024</option>
+                        <option>VoC 분석</option>
+                        <option>Customer Feedback</option>
+                    </select>
+                </div>
+                <button class="btn btn--secondary sidebar__add-project">+ 새 프로젝트</button>
+            </div>
+        </div>
+
+        <nav class="sidebar__nav">
+            <div class="menu-group">
+                <h3 class="menu-group__title">이 프로젝트</h3>
+                <ul class="menu-group__list">
+                    <li class="menu-group__item menu-group__item--active">대시보드</li>
+                    <li class="menu-group__item">데이터 관리</li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h3 class="menu-group__title">분석 도구</h3>
+                <ul class="menu-group__list">
+                    <li class="menu-group__item">페르소나 추출</li>
+                    <li class="menu-group__item">감성 분석</li>
+                    <li class="menu-group__item">키워드 클러스터링</li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h3 class="menu-group__title">결과물</h3>
+                <ul class="menu-group__list">
+                    <li class="menu-group__item">요약 리포트</li>
+                    <li class="menu-group__item">히스토리</li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="sidebar__footer">
+            <button class="btn btn--secondary sidebar__footer-btn">입력</button>
+            <button class="btn btn--primary sidebar__footer-btn">결과</button>
+        </div>
+    </aside>
+
+    <div class="main-area">
+        <nav class="gnb">
+            <div class="gnb__search">Search...</div>
+            <div class="gnb__menu">
+                <button class="btn btn--secondary gnb__menu-item">Documentation</button>
+                <button class="btn btn--secondary gnb__menu-item">Settings</button>
+            </div>
+        </nav>
+
+        <main class="content">
+            <header class="content__header">
+                <h1 class="content__title">VoC Analyzer</h1>
+                <p class="content__description">리뷰 데이터를 입력하여 고객의 페르소나와 핵심 인사이트를 추출하세요.</p>
+            </header>
+
+            <section class="content__body">
+                <div class="input-area">
+                    <label for="voc-input" class="input-area__label">Review Data</label>
+                    <textarea id="voc-input" class="input-box" placeholder="여기에 분석할 리뷰 데이터를 붙여넣으세요..."></textarea>
+                </div>
+
+                <div class="option-grid">
+                    <div class="option-item">
+                        <span class="option-item__label">Persona Extraction</span>
+                        <label class="toggle">
+                            <input type="checkbox" class="toggle__input" checked>
+                            <span class="toggle__slider"></span>
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <span class="option-item__label">Sentiment Analysis</span>
+                        <label class="toggle">
+                            <input type="checkbox" class="toggle__input" checked>
+                            <span class="toggle__slider"></span>
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <span class="option-item__label">Keyword Clustering</span>
+                        <label class="toggle">
+                            <input type="checkbox" class="toggle__input">
+                            <span class="toggle__slider"></span>
+                        </label>
+                    </div>
+                    <div class="option-item">
+                        <span class="option-item__label">Summary Report</span>
+                        <label class="toggle">
+                            <input type="checkbox" class="toggle__input">
+                            <span class="toggle__slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="action-area">
+                    <button class="btn btn--primary action-area__submit">
+                        분석 실행
+                        <i class="icon-arrow"></i>
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
